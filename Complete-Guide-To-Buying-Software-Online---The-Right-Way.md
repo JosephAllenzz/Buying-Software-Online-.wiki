@@ -10,11 +10,15 @@ In the early days of the personal computer, every software purchase that you mad
 
 Electronic software delivery is a revolutionary development that allows you to download software directly to your computer. The need for the physical components of software downloading are now a thing of the past, and [electronic software delivery](http://www.asbis.com/microsoft-esd) (ESD) is something that offers numerous tangible benefits.
 
-•	24/7 availability
-•	Accelerated delivery time
-•	Security (both short-term and long-term)
-•	The ability to substantially save on the software you need
-•	Continuous access to customer service
+• 24/7 availability
+
+• Accelerated delivery time
+
+• Security (both short-term and long-term)
+
+• The ability to substantially save on the software you need
+
+• Continuous access to customer service
 
 Many people fear that by downloading software, they will not be sure if they are getting the correct product or if they will be able to be helped along the way. But this is simply not the case. Most online software retailers offer some sort of 24/7 customer service which means not only will you be able to still have your questions answered, but you will also be able to have them answered any time day or night.
 
@@ -36,10 +40,14 @@ Yes. Microsoft wants to make sure that its products are as accessible as possibl
 
 There are a number of different Microsoft Products that are immediately available to be downloaded online:
 
-•	Microsoft Office (Home, Business, Student, Personal, and Professional)
-•	Microsoft Project (Standard and Professional)
-•	Microsoft Visio (Standard and Professional)
-•	Microsoft Windows 10 (Home and Professional)
+• Microsoft Office (Home, Business, Student, Personal, and Professional)
+
+• Microsoft Project (Standard and Professional)
+
+• Microsoft Visio (Standard and Professional)
+
+• Microsoft Windows 10 (Home and Professional)
+
 These are all products that could be purchased in a physical store, but can typically be purchased for much cheaper online.
 
 In addition to getting the full version of the software itself, you also get the end user licensing agreement (EULA) necessary to prove you are the software’s rightful owner. If for some reason the download is interrupted or corrupted, you are not without hope. As long as you still have your original software key, you will be able to download it again.
@@ -48,10 +56,13 @@ In addition to getting the full version of the software itself, you also get the
 
 Because the products are exactly the same and you still have access to 24/7 customer support, shopping for software online ought to be considered at least as good of an option as shopping for software in a physical store. But there are several ways in which an electronic software delivery actually decreases costs, and because of this, online shopping seems to actually be much better.
 
-•	Eliminate the cost of shipping through the mail
-•	Eliminate the overhead (rent, staff, etc.) that drives up the cost of purchasing in a physical store
-•	Eliminate the costs of the physical product itself (the box, the CDs, etc.)
-•	Be able to access numerous exclusive discounts you will not be able to find elsewhere
+• Eliminate the cost of shipping through the mail
+
+• Eliminate the overhead (rent, staff, etc.) that drives up the cost of purchasing in a physical store
+
+• Eliminate the costs of the physical product itself (the box, the CDs, etc.)
+
+• Be able to access numerous exclusive discounts you will not be able to find elsewhere
 
 The software marketplace is rapidly changing. More software providers are realizing the benefits of operating online, and more customers are enjoying the benefits of this remarkable change in the industry.
 
