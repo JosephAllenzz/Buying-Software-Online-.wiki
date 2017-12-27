@@ -54,3 +54,5 @@ Because the products are exactly the same and you still have access to 24/7 cust
 •	Be able to access numerous exclusive discounts you will not be able to find elsewhere
 
 The software marketplace is rapidly changing. More software providers are realizing the benefits of operating online, and more customers are enjoying the benefits of this remarkable change in the industry.
+
+[Microsoft](https://www.microsoft.com/en-us/) has realized that the future of software is dependent upon creating a positive relationship with online retailers. Because of this, they have specifically shifted their focus to working with their officially licensed partners. These partners are able to realize substantial discount opportunities that the physical stores simply do not qualify for, and because of this, Microsoft, their partners, and the end consumer all stand to tremendously benefit.
